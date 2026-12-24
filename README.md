@@ -1,5 +1,6 @@
 # AEGIS — Autonomous AI Software Debugging, Root Cause Analysis & Self-Repair System
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-aegis--ai--debugger.vercel.app-0ea5e9.svg)](https://aegis-ai-debugger.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-cyan.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-emerald.svg)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688.svg)](backend/main.py)
