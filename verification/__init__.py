@@ -130,7 +130,11 @@ class VerificationEngine:
 
         with tempfile.TemporaryDirectory(prefix="aegis_sandbox_") as tmpdir:
             tmp_path = Path(tmpdir)
-            shutil.copytree(PROJECT_ROOT / "microservices", tmp_path / "microservices")
+            shutil.copytree(
+                PROJECT_ROOT / "microservices",
+                tmp_path / "microservices",
+                ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
+            )
             patched_target = tmp_path / target_file
             patched_target.write_text(patched_code, encoding="utf-8")
 
